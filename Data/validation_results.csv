@@ -1,8 +1,0 @@
-model,AP (pooled),AP 2015,AP 2016,AP 2017,ROC-AUC,precision @ recall 0.8,recall
-Constant (base rate),0.192,0.106,0.224,0.245,0.5,0.192,1.0
-Riegel formula,0.192,0.106,0.224,0.245,0.5,0.192,1.0
-Rule: drift_4,0.328,0.237,0.336,0.36,0.684,0.253,0.8
-Logistic regression,0.404,0.277,0.45,0.475,0.724,0.272,0.8
-Logistic regression + race feats,0.269,0.278,0.453,0.476,0.601,0.229,0.8
-Boosted trees,0.438,0.279,0.475,0.504,0.75,0.283,0.8
-Boosted trees + race feats,0.438,0.271,0.479,0.51,0.749,0.285,0.8

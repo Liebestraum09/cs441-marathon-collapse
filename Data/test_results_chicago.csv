@@ -1,8 +1,0 @@
-model,AP,AP 95% CI,ROC-AUC,precision @ Boston thr,recall @ Boston thr
-Constant (base rate),0.289,"[0.241, 0.337]",0.5,0.289,1.0
-Riegel formula,0.289,"[0.241, 0.337]",0.5,0.289,1.0
-Rule: drift_4,0.429,"[0.346, 0.536]",0.653,0.397,0.583
-Logistic regression,0.597,"[0.498, 0.696]",0.77,0.46,0.781
-Logistic regression + race feats,0.591,"[0.492, 0.694]",0.765,0.727,0.167
-Boosted trees,0.624,"[0.526, 0.722]",0.796,0.53,0.635
-Boosted trees + race feats,0.631,"[0.535, 0.723]",0.808,0.706,0.375

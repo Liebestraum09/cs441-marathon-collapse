@@ -1,6 +1,0 @@
-comparison,AP diff,95% CI,p (bootstrap)
-Boosted trees vs Logistic regression,0.027,"[-0.029, 0.081]",0.327
-Boosted trees vs Rule: drift_4,0.186,"[0.084, 0.286]",0.001
-Logistic regression vs Rule: drift_4,0.159,"[0.059, 0.256]",0.002
-Boosted trees vs Constant (base rate),0.338,"[0.253, 0.422]",0.0
-Boosted trees + race feats vs Boosted trees,0.007,"[-0.030, 0.043]",0.728
