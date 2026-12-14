@@ -1,0 +1,3 @@
+model,Boston val: predicted,Boston val: actual,Chicago: predicted,Chicago: actual
+Logistic regression,0.197,0.192,0.16,0.289
+Boosted trees,0.196,0.192,0.139,0.289
